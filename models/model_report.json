@@ -1,0 +1,61 @@
+{
+  "project": "EdgePulse BatteryGuard AI",
+  "model_name": "Battery Cell Anomaly Detector",
+  "model_type": "IsolationForest",
+  "features": [
+    "voltage",
+    "current",
+    "temperature",
+    "soc",
+    "charge_rate_c",
+    "internal_resistance_proxy",
+    "temp_rise_rate",
+    "voltage_delta_from_pack_avg",
+    "temp_delta_from_pack_avg",
+    "cell_imbalance_score"
+  ],
+  "training_rows_normal_only": 5000,
+  "test_rows": 3000,
+  "accuracy": 0.959,
+  "precision_anomaly": 0.9242144177449169,
+  "recall_anomaly": 1.0,
+  "f1_anomaly": 0.9606147934678194,
+  "confusion_matrix": [
+    [
+      1377,
+      123
+    ],
+    [
+      0,
+      1500
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 0.918,
+      "f1-score": 0.9572471324296142,
+      "support": 1500.0
+    },
+    "1": {
+      "precision": 0.9242144177449169,
+      "recall": 1.0,
+      "f1-score": 0.9606147934678194,
+      "support": 1500.0
+    },
+    "accuracy": 0.959,
+    "macro avg": {
+      "precision": 0.9621072088724585,
+      "recall": 0.9590000000000001,
+      "f1-score": 0.9589309629487168,
+      "support": 3000.0
+    },
+    "weighted avg": {
+      "precision": 0.9621072088724585,
+      "recall": 0.959,
+      "f1-score": 0.9589309629487167,
+      "support": 3000.0
+    }
+  },
+  "important_note": "Hackathon proof-of-concept only. Real EV deployment needs real BMS data and safety validation."
+}

@@ -1,0 +1,1192 @@
+{
+  "single_cell_request": {
+    "cell_id": 7,
+    "voltage": 3.48,
+    "current": 32.5,
+    "temperature": 52.6,
+    "soc": 61.2,
+    "charge_rate_c": 0.65,
+    "internal_resistance_proxy": 0.064,
+    "temp_rise_rate": 0.21,
+    "voltage_delta_from_pack_avg": -0.18,
+    "temp_delta_from_pack_avg": 9.4,
+    "cell_imbalance_score": 25.52
+  },
+  "single_cell_response": {
+    "success": true,
+    "message": "Prediction complete",
+    "data": {
+      "request_id": "0fdf8616-1644-486b-9800-8ac1172e26a1",
+      "timestamp": "2026-06-28T09:11:45.387099+00:00",
+      "project": "EdgePulse BatteryGuard AI",
+      "model_version": "1.0.0",
+      "cell_id": 7,
+      "input": {
+        "cell_id": 7,
+        "voltage": 3.48,
+        "current": 32.5,
+        "temperature": 52.6,
+        "soc": 61.2,
+        "charge_rate_c": 0.65,
+        "internal_resistance_proxy": 0.064,
+        "temp_rise_rate": 0.21,
+        "voltage_delta_from_pack_avg": -0.18,
+        "temp_delta_from_pack_avg": 9.4,
+        "cell_imbalance_score": 25.52
+      },
+      "prediction": {
+        "status": "ANOMALY",
+        "risk_level": "CRITICAL",
+        "severity_rank": 3,
+        "color": "#ef4444",
+        "raw_model_output": -1,
+        "anomaly_score": -0.172954,
+        "confidence_score": 94.51,
+        "battery_health_score": 0.0,
+        "is_safe_to_continue": false
+      },
+      "explanation": [
+        {
+          "type": "thermal",
+          "severity": "high",
+          "message": "Cell temperature is very high compared with normal operation."
+        },
+        {
+          "type": "voltage",
+          "severity": "high",
+          "message": "Cell voltage is low, which may indicate imbalance or degradation."
+        },
+        {
+          "type": "imbalance",
+          "severity": "high",
+          "message": "Voltage imbalance detected compared with pack average."
+        },
+        {
+          "type": "thermal_imbalance",
+          "severity": "high",
+          "message": "This cell is significantly hotter than neighboring cells."
+        },
+        {
+          "type": "degradation",
+          "severity": "high",
+          "message": "Internal-resistance proxy is high, suggesting possible cell aging or degradation."
+        },
+        {
+          "type": "trend",
+          "severity": "high",
+          "message": "Temperature rise rate is abnormal, indicating early thermal risk."
+        },
+        {
+          "type": "pack_balance",
+          "severity": "medium",
+          "message": "Cell imbalance score is high compared with normal battery behavior."
+        }
+      ],
+      "suggested_action": "Trigger local safety alert, reduce load, stop high-current operation, and inspect the cell immediately.",
+      "dashboard_card": {
+        "cell_id": 7,
+        "title": "Cell 7",
+        "status_badge": "CRITICAL",
+        "color": "#ef4444",
+        "severity_rank": 3,
+        "health_score": 0.0,
+        "voltage": 3.48,
+        "temperature": 52.6,
+        "soc": 61.2
+      }
+    }
+  },
+  "pack_request": {
+    "readings": [
+      {
+        "cell_id": 1,
+        "voltage": 3.738,
+        "current": 29.34,
+        "temperature": 36.71,
+        "soc": 74.04,
+        "charge_rate_c": 0.5868,
+        "internal_resistance_proxy": 0.02087,
+        "temp_rise_rate": 0.0157,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 2,
+        "voltage": 3.746,
+        "current": 26.24,
+        "temperature": 32.83,
+        "soc": 74.16,
+        "charge_rate_c": 0.5248,
+        "internal_resistance_proxy": 0.01806,
+        "temp_rise_rate": 0.0113,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 3,
+        "voltage": 3.831,
+        "current": 27.81,
+        "temperature": 36.52,
+        "soc": 70.8,
+        "charge_rate_c": 0.5562,
+        "internal_resistance_proxy": 0.01574,
+        "temp_rise_rate": 0.025,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 4,
+        "voltage": 3.837,
+        "current": 29.19,
+        "temperature": 32.51,
+        "soc": 72.11,
+        "charge_rate_c": 0.5838,
+        "internal_resistance_proxy": 0.01894,
+        "temp_rise_rate": 0.0182,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 5,
+        "voltage": 3.85,
+        "current": 27.33,
+        "temperature": 35.78,
+        "soc": 72.55,
+        "charge_rate_c": 0.5466,
+        "internal_resistance_proxy": 0.02221,
+        "temp_rise_rate": 0.0182,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 6,
+        "voltage": 3.896,
+        "current": 27.86,
+        "temperature": 36.41,
+        "soc": 72.83,
+        "charge_rate_c": 0.5572,
+        "internal_resistance_proxy": 0.02251,
+        "temp_rise_rate": 0.0168,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 7,
+        "voltage": 3.48,
+        "current": 32.5,
+        "temperature": 52.6,
+        "soc": 61.2,
+        "charge_rate_c": 0.65,
+        "internal_resistance_proxy": 0.064,
+        "temp_rise_rate": 0.21,
+        "voltage_delta_from_pack_avg": -0.18,
+        "temp_delta_from_pack_avg": 9.4,
+        "cell_imbalance_score": 25.52
+      },
+      {
+        "cell_id": 8,
+        "voltage": 3.762,
+        "current": 28.79,
+        "temperature": 34.87,
+        "soc": 75.14,
+        "charge_rate_c": 0.5758,
+        "internal_resistance_proxy": 0.0236,
+        "temp_rise_rate": 0.0146,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 9,
+        "voltage": 3.771,
+        "current": 28.94,
+        "temperature": 33.9,
+        "soc": 75.71,
+        "charge_rate_c": 0.5788,
+        "internal_resistance_proxy": 0.01456,
+        "temp_rise_rate": 0.0192,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 10,
+        "voltage": 3.85,
+        "current": 29.95,
+        "temperature": 33.17,
+        "soc": 74.75,
+        "charge_rate_c": 0.599,
+        "internal_resistance_proxy": 0.01754,
+        "temp_rise_rate": 0.0225,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 11,
+        "voltage": 3.838,
+        "current": 29.96,
+        "temperature": 37.25,
+        "soc": 74.8,
+        "charge_rate_c": 0.5992,
+        "internal_resistance_proxy": 0.01649,
+        "temp_rise_rate": 0.0212,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      },
+      {
+        "cell_id": 12,
+        "voltage": 3.818,
+        "current": 29.25,
+        "temperature": 32.23,
+        "soc": 69.44,
+        "charge_rate_c": 0.585,
+        "internal_resistance_proxy": 0.01705,
+        "temp_rise_rate": 0.0108,
+        "voltage_delta_from_pack_avg": 0.01,
+        "temp_delta_from_pack_avg": 0.4,
+        "cell_imbalance_score": 1.3
+      }
+    ]
+  },
+  "pack_response": {
+    "success": true,
+    "message": "Pack prediction complete",
+    "data": {
+      "request_id": "84180a7f-1a8e-4e33-9ab7-cc62510ecac8",
+      "timestamp": "2026-06-28T09:11:46.329496+00:00",
+      "project": "EdgePulse BatteryGuard AI",
+      "model_version": "1.0.0",
+      "pack_summary": {
+        "pack_status": "CRITICAL",
+        "pack_color": "#ef4444",
+        "pack_health_score": 81.63,
+        "total_cells": 12,
+        "normal_count": 11,
+        "warning_count": 0,
+        "critical_count": 1,
+        "critical_cells": [
+          7
+        ],
+        "warning_cells": [],
+        "normal_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "alert_title": "Critical battery anomaly detected",
+        "recommended_action": "Trigger local safety alert, reduce load, stop high-current operation, and inspect the cell immediately."
+      },
+      "pack_metrics": {
+        "average_voltage": 3.7848,
+        "average_temperature": 36.232,
+        "estimated_pack_voltage": 45.417,
+        "hottest_cell_id": 7,
+        "hottest_cell_temperature": 52.6,
+        "lowest_voltage_cell_id": 7,
+        "lowest_cell_voltage": 3.48,
+        "highest_risk_cell_id": 7
+      },
+      "dashboard": {
+        "cards": [
+          {
+            "cell_id": 1,
+            "title": "Cell 1",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 91.12,
+            "voltage": 3.738,
+            "temperature": 36.71,
+            "soc": 74.04
+          },
+          {
+            "cell_id": 2,
+            "title": "Cell 2",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 92.33,
+            "voltage": 3.746,
+            "temperature": 32.83,
+            "soc": 74.16
+          },
+          {
+            "cell_id": 3,
+            "title": "Cell 3",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 78.24,
+            "voltage": 3.831,
+            "temperature": 36.52,
+            "soc": 70.8
+          },
+          {
+            "cell_id": 4,
+            "title": "Cell 4",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 91.92,
+            "voltage": 3.837,
+            "temperature": 32.51,
+            "soc": 72.11
+          },
+          {
+            "cell_id": 5,
+            "title": "Cell 5",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 90.71,
+            "voltage": 3.85,
+            "temperature": 35.78,
+            "soc": 72.55
+          },
+          {
+            "cell_id": 6,
+            "title": "Cell 6",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 90.21,
+            "voltage": 3.896,
+            "temperature": 36.41,
+            "soc": 72.83
+          },
+          {
+            "cell_id": 7,
+            "title": "Cell 7",
+            "status_badge": "CRITICAL",
+            "color": "#ef4444",
+            "severity_rank": 3,
+            "health_score": 0.0,
+            "voltage": 3.48,
+            "temperature": 52.6,
+            "soc": 61.2
+          },
+          {
+            "cell_id": 8,
+            "title": "Cell 8",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 91.3,
+            "voltage": 3.762,
+            "temperature": 34.87,
+            "soc": 75.14
+          },
+          {
+            "cell_id": 9,
+            "title": "Cell 9",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 89.37,
+            "voltage": 3.771,
+            "temperature": 33.9,
+            "soc": 75.71
+          },
+          {
+            "cell_id": 10,
+            "title": "Cell 10",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 85.54,
+            "voltage": 3.85,
+            "temperature": 33.17,
+            "soc": 74.75
+          },
+          {
+            "cell_id": 11,
+            "title": "Cell 11",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 83.64,
+            "voltage": 3.838,
+            "temperature": 37.25,
+            "soc": 74.8
+          },
+          {
+            "cell_id": 12,
+            "title": "Cell 12",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 95.15,
+            "voltage": 3.818,
+            "temperature": 32.23,
+            "soc": 69.44
+          }
+        ],
+        "temperature_chart": [
+          {
+            "cell_id": 1,
+            "temperature": 36.71
+          },
+          {
+            "cell_id": 2,
+            "temperature": 32.83
+          },
+          {
+            "cell_id": 3,
+            "temperature": 36.52
+          },
+          {
+            "cell_id": 4,
+            "temperature": 32.51
+          },
+          {
+            "cell_id": 5,
+            "temperature": 35.78
+          },
+          {
+            "cell_id": 6,
+            "temperature": 36.41
+          },
+          {
+            "cell_id": 7,
+            "temperature": 52.6
+          },
+          {
+            "cell_id": 8,
+            "temperature": 34.87
+          },
+          {
+            "cell_id": 9,
+            "temperature": 33.9
+          },
+          {
+            "cell_id": 10,
+            "temperature": 33.17
+          },
+          {
+            "cell_id": 11,
+            "temperature": 37.25
+          },
+          {
+            "cell_id": 12,
+            "temperature": 32.23
+          }
+        ],
+        "voltage_chart": [
+          {
+            "cell_id": 1,
+            "voltage": 3.738
+          },
+          {
+            "cell_id": 2,
+            "voltage": 3.746
+          },
+          {
+            "cell_id": 3,
+            "voltage": 3.831
+          },
+          {
+            "cell_id": 4,
+            "voltage": 3.837
+          },
+          {
+            "cell_id": 5,
+            "voltage": 3.85
+          },
+          {
+            "cell_id": 6,
+            "voltage": 3.896
+          },
+          {
+            "cell_id": 7,
+            "voltage": 3.48
+          },
+          {
+            "cell_id": 8,
+            "voltage": 3.762
+          },
+          {
+            "cell_id": 9,
+            "voltage": 3.771
+          },
+          {
+            "cell_id": 10,
+            "voltage": 3.85
+          },
+          {
+            "cell_id": 11,
+            "voltage": 3.838
+          },
+          {
+            "cell_id": 12,
+            "voltage": 3.818
+          }
+        ],
+        "alerts": [
+          {
+            "cell_id": 7,
+            "risk_level": "CRITICAL",
+            "message": "Trigger local safety alert, reduce load, stop high-current operation, and inspect the cell immediately.",
+            "color": "#ef4444"
+          }
+        ]
+      },
+      "cell_results": [
+        {
+          "request_id": "2977f49f-446a-447c-bd5e-4e2a70b80f54",
+          "timestamp": "2026-06-28T09:11:45.466609+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 1,
+          "input": {
+            "cell_id": 1,
+            "voltage": 3.738,
+            "current": 29.34,
+            "temperature": 36.71,
+            "soc": 74.04,
+            "charge_rate_c": 0.5868,
+            "internal_resistance_proxy": 0.02087,
+            "temp_rise_rate": 0.0157,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.110341,
+            "confidence_score": 81.61,
+            "battery_health_score": 91.12,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 1,
+            "title": "Cell 1",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 91.12,
+            "voltage": 3.738,
+            "temperature": 36.71,
+            "soc": 74.04
+          }
+        },
+        {
+          "request_id": "24e1f54e-317a-4715-94b0-ea87dc5bcf32",
+          "timestamp": "2026-06-28T09:11:45.540472+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 2,
+          "input": {
+            "cell_id": 2,
+            "voltage": 3.746,
+            "current": 26.24,
+            "temperature": 32.83,
+            "soc": 74.16,
+            "charge_rate_c": 0.5248,
+            "internal_resistance_proxy": 0.01806,
+            "temp_rise_rate": 0.0113,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.11379,
+            "confidence_score": 81.75,
+            "battery_health_score": 92.33,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 2,
+            "title": "Cell 2",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 92.33,
+            "voltage": 3.746,
+            "temperature": 32.83,
+            "soc": 74.16
+          }
+        },
+        {
+          "request_id": "076cce27-b8df-4e08-a2cc-b73c88c1040c",
+          "timestamp": "2026-06-28T09:11:45.615596+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 3,
+          "input": {
+            "cell_id": 3,
+            "voltage": 3.831,
+            "current": 27.81,
+            "temperature": 36.52,
+            "soc": 70.8,
+            "charge_rate_c": 0.5562,
+            "internal_resistance_proxy": 0.01574,
+            "temp_rise_rate": 0.025,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.073555,
+            "confidence_score": 80.14,
+            "battery_health_score": 78.24,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 3,
+            "title": "Cell 3",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 78.24,
+            "voltage": 3.831,
+            "temperature": 36.52,
+            "soc": 70.8
+          }
+        },
+        {
+          "request_id": "b8243a57-e598-48d6-ae26-e69bba4a648e",
+          "timestamp": "2026-06-28T09:11:45.696184+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 4,
+          "input": {
+            "cell_id": 4,
+            "voltage": 3.837,
+            "current": 29.19,
+            "temperature": 32.51,
+            "soc": 72.11,
+            "charge_rate_c": 0.5838,
+            "internal_resistance_proxy": 0.01894,
+            "temp_rise_rate": 0.0182,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.112622,
+            "confidence_score": 81.7,
+            "battery_health_score": 91.92,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 4,
+            "title": "Cell 4",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 91.92,
+            "voltage": 3.837,
+            "temperature": 32.51,
+            "soc": 72.11
+          }
+        },
+        {
+          "request_id": "07908672-700d-4167-bd61-7f8feb513427",
+          "timestamp": "2026-06-28T09:11:45.772627+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 5,
+          "input": {
+            "cell_id": 5,
+            "voltage": 3.85,
+            "current": 27.33,
+            "temperature": 35.78,
+            "soc": 72.55,
+            "charge_rate_c": 0.5466,
+            "internal_resistance_proxy": 0.02221,
+            "temp_rise_rate": 0.0182,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.109177,
+            "confidence_score": 81.57,
+            "battery_health_score": 90.71,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 5,
+            "title": "Cell 5",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 90.71,
+            "voltage": 3.85,
+            "temperature": 35.78,
+            "soc": 72.55
+          }
+        },
+        {
+          "request_id": "0ebe3628-dd48-4c6e-ad35-9c017858d707",
+          "timestamp": "2026-06-28T09:11:45.854217+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 6,
+          "input": {
+            "cell_id": 6,
+            "voltage": 3.896,
+            "current": 27.86,
+            "temperature": 36.41,
+            "soc": 72.83,
+            "charge_rate_c": 0.5572,
+            "internal_resistance_proxy": 0.02251,
+            "temp_rise_rate": 0.0168,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.107756,
+            "confidence_score": 81.51,
+            "battery_health_score": 90.21,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 6,
+            "title": "Cell 6",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 90.21,
+            "voltage": 3.896,
+            "temperature": 36.41,
+            "soc": 72.83
+          }
+        },
+        {
+          "request_id": "9753c57d-929a-4426-9498-161b004dc1c2",
+          "timestamp": "2026-06-28T09:11:45.931802+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 7,
+          "input": {
+            "cell_id": 7,
+            "voltage": 3.48,
+            "current": 32.5,
+            "temperature": 52.6,
+            "soc": 61.2,
+            "charge_rate_c": 0.65,
+            "internal_resistance_proxy": 0.064,
+            "temp_rise_rate": 0.21,
+            "voltage_delta_from_pack_avg": -0.18,
+            "temp_delta_from_pack_avg": 9.4,
+            "cell_imbalance_score": 25.52
+          },
+          "prediction": {
+            "status": "ANOMALY",
+            "risk_level": "CRITICAL",
+            "severity_rank": 3,
+            "color": "#ef4444",
+            "raw_model_output": -1,
+            "anomaly_score": -0.172954,
+            "confidence_score": 94.51,
+            "battery_health_score": 0.0,
+            "is_safe_to_continue": false
+          },
+          "explanation": [
+            {
+              "type": "thermal",
+              "severity": "high",
+              "message": "Cell temperature is very high compared with normal operation."
+            },
+            {
+              "type": "voltage",
+              "severity": "high",
+              "message": "Cell voltage is low, which may indicate imbalance or degradation."
+            },
+            {
+              "type": "imbalance",
+              "severity": "high",
+              "message": "Voltage imbalance detected compared with pack average."
+            },
+            {
+              "type": "thermal_imbalance",
+              "severity": "high",
+              "message": "This cell is significantly hotter than neighboring cells."
+            },
+            {
+              "type": "degradation",
+              "severity": "high",
+              "message": "Internal-resistance proxy is high, suggesting possible cell aging or degradation."
+            },
+            {
+              "type": "trend",
+              "severity": "high",
+              "message": "Temperature rise rate is abnormal, indicating early thermal risk."
+            },
+            {
+              "type": "pack_balance",
+              "severity": "medium",
+              "message": "Cell imbalance score is high compared with normal battery behavior."
+            }
+          ],
+          "suggested_action": "Trigger local safety alert, reduce load, stop high-current operation, and inspect the cell immediately.",
+          "dashboard_card": {
+            "cell_id": 7,
+            "title": "Cell 7",
+            "status_badge": "CRITICAL",
+            "color": "#ef4444",
+            "severity_rank": 3,
+            "health_score": 0.0,
+            "voltage": 3.48,
+            "temperature": 52.6,
+            "soc": 61.2
+          }
+        },
+        {
+          "request_id": "144976f0-f875-48a0-b42f-1128f0d11790",
+          "timestamp": "2026-06-28T09:11:46.016250+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 8,
+          "input": {
+            "cell_id": 8,
+            "voltage": 3.762,
+            "current": 28.79,
+            "temperature": 34.87,
+            "soc": 75.14,
+            "charge_rate_c": 0.5758,
+            "internal_resistance_proxy": 0.0236,
+            "temp_rise_rate": 0.0146,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.110844,
+            "confidence_score": 81.63,
+            "battery_health_score": 91.3,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 8,
+            "title": "Cell 8",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 91.3,
+            "voltage": 3.762,
+            "temperature": 34.87,
+            "soc": 75.14
+          }
+        },
+        {
+          "request_id": "e0c028f6-861a-417b-a884-2099371f052a",
+          "timestamp": "2026-06-28T09:11:46.093735+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 9,
+          "input": {
+            "cell_id": 9,
+            "voltage": 3.771,
+            "current": 28.94,
+            "temperature": 33.9,
+            "soc": 75.71,
+            "charge_rate_c": 0.5788,
+            "internal_resistance_proxy": 0.01456,
+            "temp_rise_rate": 0.0192,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.105348,
+            "confidence_score": 81.41,
+            "battery_health_score": 89.37,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 9,
+            "title": "Cell 9",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 89.37,
+            "voltage": 3.771,
+            "temperature": 33.9,
+            "soc": 75.71
+          }
+        },
+        {
+          "request_id": "b73d5918-3c6f-4291-8193-def8e56f8e90",
+          "timestamp": "2026-06-28T09:11:46.171523+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 10,
+          "input": {
+            "cell_id": 10,
+            "voltage": 3.85,
+            "current": 29.95,
+            "temperature": 33.17,
+            "soc": 74.75,
+            "charge_rate_c": 0.599,
+            "internal_resistance_proxy": 0.01754,
+            "temp_rise_rate": 0.0225,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.094406,
+            "confidence_score": 80.98,
+            "battery_health_score": 85.54,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 10,
+            "title": "Cell 10",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 85.54,
+            "voltage": 3.85,
+            "temperature": 33.17,
+            "soc": 74.75
+          }
+        },
+        {
+          "request_id": "fa3863ef-e716-487f-8bdf-83881381f8ff",
+          "timestamp": "2026-06-28T09:11:46.250336+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 11,
+          "input": {
+            "cell_id": 11,
+            "voltage": 3.838,
+            "current": 29.96,
+            "temperature": 37.25,
+            "soc": 74.8,
+            "charge_rate_c": 0.5992,
+            "internal_resistance_proxy": 0.01649,
+            "temp_rise_rate": 0.0212,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.088972,
+            "confidence_score": 80.76,
+            "battery_health_score": 83.64,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 11,
+            "title": "Cell 11",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 83.64,
+            "voltage": 3.838,
+            "temperature": 37.25,
+            "soc": 74.8
+          }
+        },
+        {
+          "request_id": "101caa9e-97a4-4d3d-a8d1-8a32ffb7dca9",
+          "timestamp": "2026-06-28T09:11:46.329225+00:00",
+          "project": "EdgePulse BatteryGuard AI",
+          "model_version": "1.0.0",
+          "cell_id": 12,
+          "input": {
+            "cell_id": 12,
+            "voltage": 3.818,
+            "current": 29.25,
+            "temperature": 32.23,
+            "soc": 69.44,
+            "charge_rate_c": 0.585,
+            "internal_resistance_proxy": 0.01705,
+            "temp_rise_rate": 0.0108,
+            "voltage_delta_from_pack_avg": 0.01,
+            "temp_delta_from_pack_avg": 0.4,
+            "cell_imbalance_score": 1.3
+          },
+          "prediction": {
+            "status": "NORMAL",
+            "risk_level": "NORMAL",
+            "severity_rank": 1,
+            "color": "#22c55e",
+            "raw_model_output": 1,
+            "anomaly_score": 0.121858,
+            "confidence_score": 82.07,
+            "battery_health_score": 95.15,
+            "is_safe_to_continue": true
+          },
+          "explanation": [
+            {
+              "type": "normal",
+              "severity": "low",
+              "message": "Battery-cell pattern is close to the learned normal behavior."
+            }
+          ],
+          "suggested_action": "Continue normal operation and keep logging battery data.",
+          "dashboard_card": {
+            "cell_id": 12,
+            "title": "Cell 12",
+            "status_badge": "NORMAL",
+            "color": "#22c55e",
+            "severity_rank": 1,
+            "health_score": 95.15,
+            "voltage": 3.818,
+            "temperature": 32.23,
+            "soc": 69.44
+          }
+        }
+      ]
+    }
+  },
+  "react_mapping": {
+    "packStatus": "data.pack_summary.pack_status",
+    "packHealthScore": "data.pack_summary.pack_health_score",
+    "batteryCards": "data.dashboard.cards",
+    "temperatureChart": "data.dashboard.temperature_chart",
+    "voltageChart": "data.dashboard.voltage_chart",
+    "alerts": "data.dashboard.alerts",
+    "cellResults": "data.cell_results"
+  }
+}
